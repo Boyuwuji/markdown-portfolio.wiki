@@ -2,7 +2,7 @@
 ## Week 1
 ### etc.
 ### Other Internet Protocols
-I just learn the very Basic computer info or network info from this course, it's useful.
+I just learn the very Basic network info from this course, it's useful.
 * Hypertext Transfer Protocols (HTTP) are used on top of Transmission Control Protocol (TCP) to transfer webpages and other content from websites.
 * Dynamic Host Configuration Protocol (DHCP), is used to assign your computer an IP address.
 * Domain Name System Protocol (DNS), Your computer then checks with the DNS server associated with the domain name and then returns the correct IP address.
